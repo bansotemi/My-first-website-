@@ -1,2 +1,2 @@
 # My-first-website-
-This is my first wesite
+This is my first website
